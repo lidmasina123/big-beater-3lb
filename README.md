@@ -48,7 +48,7 @@ The robot runs on a 6S LiPo battery, providing high voltage for the weapon and d
 
 The robot uses 3D-printed structural and supporting components.
 
-The total filament used weighs approximately **80 g**.
+The total filament used weighs approximately **280 g**.
 
 ## 7. Carbon Fiber Construction
 
@@ -71,7 +71,7 @@ The carbon fiber components are designed to fit within a **30 × 40 cm carbon fi
 | Radio | RadioMaster Pocket ELRS |
 | Weapon | Dual-disk spinner |
 | Weapon design priority | Maximum rotational inertia |
-| 3D-printed filament usage | Approximately 80 g |
+| 3D-printed filament usage | Approximately 280 g |
 | Carbon fiber sheet requirement | 30 × 40 cm |
 
 ---
