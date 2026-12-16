@@ -154,6 +154,10 @@ Check all fasteners, wiring, and moving components.
 > A detailed assembly guide with photos will be added once the robot has been fully built. Further assembly instructions will be provided as the project progresses.
 
 ---
+## wiering diagram 
+
+
+<img width="670" height="685" alt="Ekrānuzņēmums 2026-12-16 190533" src="https://github.com/user-attachments/assets/8c2ef32e-1056-4480-ae7f-143e9fa778d2" />
 
 # Additional Information
 
